@@ -1,0 +1,58 @@
+[
+  {
+    "technology": "10x Genomics Chromium",
+    "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155698",
+    "cell_count": "Unknown",
+    "organism": "Homo sapiens",
+    "title": "Multimodal Mapping of the Tumor and Peripheral Blood Immune Landscape in Human Pancreatic Cancer",
+    "sample_count": 41,
+    "evidence_status": "UNVERIFIED",
+    "accession": "GSE155698",
+    "patient_count": "Unknown",
+    "score": 50,
+    "data_format": "RAW (Tar)",
+    "disease": "Pancreatic ductal adenocarcinoma"
+  },
+  {
+    "disease": "Pancreatic ductal adenocarcinoma",
+    "sample_count": 23,
+    "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111672",
+    "cell_count": "Unknown",
+    "evidence_status": "UNVERIFIED",
+    "data_format": "TXT, RAW (Tar)",
+    "score": 40,
+    "technology": "inDrop / Spatial Transcriptomics",
+    "accession": "GSE111672",
+    "patient_count": "Unknown",
+    "title": "Integrating microarray-based spatial transcriptomics and single-cell RNA-seq reveals tissue architecture in pancreatic ductal adenocarcinomas",
+    "organism": "Homo sapiens"
+  },
+  {
+    "technology": "Single-cell RNA sequencing",
+    "title": "Single-cell transcriptomics of normal pancreas, intraductal papillary mucinous neoplasm, and pancreatic adenosquamous carcinoma reveals the heterogeneous progression of pancreatic ductal and stromal cells",
+    "organism": "Homo sapiens",
+    "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165399",
+    "evidence_status": "UNVERIFIED",
+    "disease": "Pancreatic adenosquamous carcinoma / IPMN / Normal",
+    "sample_count": 3,
+    "cell_count": "~10,346",
+    "data_format": "RAW (Tar)",
+    "patient_count": "Unknown",
+    "score": 37,
+    "accession": "GSE165399"
+  },
+  {
+    "accession": "GSE154778",
+    "technology": "10x Genomics Chromium",
+    "disease": "Pancreatic ductal adenocarcinoma",
+    "data_format": "CSV, RAW (Tar)",
+    "score": 37,
+    "geo_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154778",
+    "sample_count": 16,
+    "organism": "Homo sapiens",
+    "title": "Single-cell transcriptomics analysis of pancreatic primary tumor and metastatic biopsy tissues",
+    "patient_count": "Unknown",
+    "cell_count": "Unknown",
+    "evidence_status": "UNVERIFIED"
+  }
+]

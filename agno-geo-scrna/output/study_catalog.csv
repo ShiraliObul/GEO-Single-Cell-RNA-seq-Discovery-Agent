@@ -1,0 +1,5 @@
+rank,accession,title,sample_count,patient_count,single_cell_status,single_cell_evidence,detected_formats,score,geo_url
+1,GSE155698,Multimodal Mapping of the Tumor and Peripheral Blood Immune Landscape in Human Pancreatic Cancer,41,Unknown,,,,50,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155698
+2,GSE111672,Integrating microarray-based spatial transcriptomics and single-cell RNA-seq reveals tissue architecture in pancreatic ductal adenocarcinomas,23,Unknown,,,,40,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111672
+3,GSE165399,"Single-cell transcriptomics of normal pancreas, intraductal papillary mucinous neoplasm, and pancreatic adenosquamous carcinoma reveals the heterogeneous progression of pancreatic ductal and stromal cells",3,Unknown,,,,37,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165399
+4,GSE154778,Single-cell transcriptomics analysis of pancreatic primary tumor and metastatic biopsy tissues,16,Unknown,,,,37,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154778
